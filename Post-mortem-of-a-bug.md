@@ -271,7 +271,7 @@ already staged. A restart of the mom would result in the attempt to
 run these jobs anyway.
 
 In the function `send_job_work`, a comment mentions that if failure
-occurs, pbs<sub>mom</sub> should purge the job and pbs<sub>server</sub> should set job
+occurs, `pbs_mom` should purge the job and `pbs_server` should set job
 state to idle with an error message. It is clear that the mom does
 no such thing.
 
