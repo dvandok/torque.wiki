@@ -1,4 +1,4 @@
-I've spend several days on a bug chase in Torque 4.2.10. It was a
+I've spent several days on a bug chase in Torque 4.2.10. It was a
 worthy adversary, but thanks to the unique scale of our production
 set-up it could not hide for very long. The following is a
 distillation of the notes taken along the way.
